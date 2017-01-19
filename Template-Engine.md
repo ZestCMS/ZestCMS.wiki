@@ -13,3 +13,8 @@ Assign datas like this :
     $tpl->set('my_var', 'This is a sample text');
     $tpl->set('second_var', new Object());
 
+Finally, you have to add the template in a response to display it.
+
+## For designers
+
+ 
